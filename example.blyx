@@ -1,0 +1,8 @@
+use classification;
+
+fn main() {
+    let table = class_confusion([1, 0, 1, 0], [0.9, 0.6, 0.4, 0.1], 0.5);
+    println!(class_precision(at(table, 0), at(table, 1)));
+    println!(class_recall(at(table, 0), at(table, 3)));
+    println!(class_cost(at(table, 1), at(table, 3), 1.0, 5.0));
+}
