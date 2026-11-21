@@ -1,4 +1,4 @@
-<img src="assets/logo.png" width="88" height="88" alt="Blyx classification logo">
+<img src="assets/logo.png" width="88" height="88" alt="Blyx penguin sorting prediction shapes into a four-cell confusion matrix.">
 
 # Blyx Classification
 
