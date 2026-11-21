@@ -1,3 +1,5 @@
+<img src="assets/logo.png" width="88" height="88" alt="Blyx classification logo">
+
 # Blyx Classification
 
 Measure the mistakes a binary classifier makes at a decision threshold. The same accuracy can hide very different false-positive and false-negative costs. This library exposes the confusion counts and lets the caller assign the costs.
@@ -16,7 +18,7 @@ The example prints precision `0.5`, recall `0.5`, and total cost `6` for one fal
 ## Use in another Blyx project
 
 ```sh
-git clone --depth 1 --branch v0.1.0 https://github.com/Rahulchaube1/blyx-classification.git vendor/classification
+git clone --depth 1 --branch v0.1.1 https://github.com/Rahulchaube1/blyx-classification.git vendor/classification
 ```
 
 ```blyx
@@ -42,3 +44,7 @@ Save the program beside the `vendor` directory and run `blyxc native-run main.bl
 Use equally sized, nonempty vectors, finite probabilities, and a threshold in [0,1]. Supply nonnegative counts and costs to the scalar helpers. Pick a threshold on validation data and evaluate it on separate held-out observations.
 
 [Blyx package catalog](https://www.blyx-lang.space/packages) · [Blyx compiler](https://github.com/Rahulchaube1/blyxxxx/releases/tag/v0.2.1)
+
+## Contribute
+
+Run the documented tests, then open a pull request with a small input that reproduces the behavior you want to change. Include the expected result and your Blyx compiler version. [Package issues](https://github.com/Rahulchaube1/blyx-classification/issues) · [Ecosystem catalog](https://www.blyx-lang.space/packages)
