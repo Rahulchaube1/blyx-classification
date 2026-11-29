@@ -4,6 +4,9 @@
 
 Measure the mistakes a binary classifier makes at a decision threshold. The same accuracy can hide very different false-positive and false-negative costs. This library exposes the confusion counts and lets the caller assign the costs.
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-classification](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-classification.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-classification)
+
 ## Run the example
 
 Install the Blyx 0.2.1 CLI, Rust 1.85 or newer, and a system linker. From this repository:
